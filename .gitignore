@@ -1,0 +1,11 @@
+# Sanal Ortamlar
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Veri ve Büyük Çıktılar
+data/raw/
+reports/figures/
+reports/metrics_*.json
+models/
